@@ -1,0 +1,7 @@
+version: 1
+app: app/build/outputs/apk/debug/app-debug.apk # TODO: the APK your build produces
+# Replace with your suite, e.g. mvn test or npx wdio run wdio.conf.js
+command: Hh
+# Optional: one JUnit XML file to attach to the run
+# report: reports/junit.xml
+timeout: 600
